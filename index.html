@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mumchimp</title>
+<meta name="description" content="Mumchimp sells sourced business opportunity packs. The store is briefly offline while it moves to new infrastructure.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cg transform='translate(0 .75)' fill='%2314706A'%3E%3Cpath d='M1 2h24l-4.1 5H5.1L1 2Z'/%3E%3Cpath d='M6.2 9.5h13.6l-3.3 5H9.5l-3.3-5Z'/%3E%3Cpath d='M10.7 17h4.6L13 22.5 10.7 17Z'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root { --bg:#F9F8F6; --surface:#FFFFFF; --border:#E7E7E1; --text:#1A1A1A; --muted:#565B62; --brand:#14706A; --action:#17191C; --on-action:#FFFFFF; color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#121314; --surface:#1A1C1E; --border:#2A2D30; --text:#F1F1EE; --muted:#A9AEB4; --brand:#3FB3A9; --action:#F1F1EE; --on-action:#121314; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); color: var(--text);
+         font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  header, main, footer { width: 100%; max-width: 640px; margin: 0 auto; padding: 0 16px; }
+  header { padding-top: 28px; display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -0.01em; font-size: 18px; }
+  header svg { width: 26px; height: 24px; }
+  main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-top: 48px; padding-bottom: 48px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 32px 28px; }
+  .status { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin: 0 0 14px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #C98A1B; }
+  h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 14px; text-wrap: balance; }
+  p { color: var(--muted); margin: 0 0 14px; }
+  .actions { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  a.button { display: inline-block; background: var(--action); color: var(--on-action); text-decoration: none; font-weight: 600;
+             padding: 11px 18px; border-radius: 10px; }
+  a.button:focus-visible, a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+  a { color: var(--brand); }
+  footer { padding-bottom: 28px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 26 24" aria-hidden="true"><g transform="translate(0 .75)" fill="currentColor" style="color:var(--brand)"><path d="M1 2h24l-4.1 5H5.1L1 2Z"/><path d="M6.2 9.5h13.6l-3.3 5H9.5l-3.3-5Z"/><path d="M10.7 17h4.6L13 22.5 10.7 17Z"/></g></svg>
+  <span>Mumchimp</span>
+</header>
+<main>
+  <div class="card">
+    <p class="status"><span class="dot" aria-hidden="true"></span>Store temporarily offline</p>
+    <h1>We're moving the store to new infrastructure.</h1>
+    <p>Mumchimp sells sourced business opportunity packs: each one is a vetted idea with the research behind it. The store is closed while we move it, and it will reopen at this address.</p>
+    <p>If you have a question or an existing order, email us and a person will reply.</p>
+    <div class="actions">
+      <a class="button" href="mailto:support@mumchimp.com">Email support@mumchimp.com</a>
+    </div>
+  </div>
+</main>
+<footer>&copy; Mumchimp</footer>
+</body>
+</html>
